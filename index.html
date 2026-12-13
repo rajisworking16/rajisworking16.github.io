@@ -69,7 +69,7 @@
   nav.main a.nav-contact{display:inline-flex;align-items:center;justify-content:center;background:#D7E2EA;color:#0C0C0C;text-decoration:none;font-weight:600;text-transform:uppercase;letter-spacing:.12em;font-size:11px;padding:10px 18px;border:1px solid #D7E2EA;border-radius:999px;white-space:nowrap;transition:transform .25s ease,background .25s ease;flex:none}
   nav.main a.nav-contact:hover{background:#fff;transform:translateY(-1px);opacity:1}
   @media(min-width:768px){nav.main a.nav-contact{font-size:13px;padding:12px 28px}}
-  @media(max-width:380px){.nav-links{gap:10px}nav.main .nav-links a{font-size:12px}nav.main a.nav-contact{padding:9px 13px;font-size:10.5px}}
+  @media(min-width:1024px){nav.main a.nav-contact{font-size:15px;padding:15px 34px}}
 
   .hero-body{padding:0 24px;display:flex;flex-direction:column}
   .hero-title-wrap{overflow:hidden;width:100%;margin-top:28px}
@@ -77,7 +77,7 @@
   .hero-heading.hero-title{background-image:linear-gradient(180deg,#9aa6b1 0%,#E6EEF3 100%)}
   h1.hero-title .br{display:none}
   .hero-sub{margin-top:14px;font-weight:500;text-transform:uppercase;letter-spacing:.18em;font-size:clamp(11px,1vw,13px);line-height:1.7;color:#d9c6c4}
-  .hero-sub .dot{color:#2fd598;margin:0 .45em}
+  .hero-sub .dot{color:#2fd598;margin:0 .15em}
   .hero-sub .nw{white-space:nowrap}
 
   .hero-portrait{display:block;margin:22px -24px 0;position:relative}
@@ -287,8 +287,7 @@
   .exp-box p + p{margin-top:10px}
   .f-mail{display:inline-block;margin-top:22px;color:#D7E2EA;font-size:clamp(1rem,2vw,1.25rem);font-weight:500;letter-spacing:.02em;text-decoration:underline;text-decoration-color:rgba(215,226,234,.35);text-underline-offset:6px;transition:text-decoration-color .2s ease}
   .f-mail:hover{text-decoration-color:#D7E2EA}
-  @media(max-width:479px){ .nav-links a.nav-opt{display:none} }
-  @media(min-width:768px) and (max-width:1023px){ .nav-links{gap:20px} nav.main .nav-links a{font-size:15px} }
+  @media(max-width:380px){nav.main{padding-left:18px;padding-right:18px;gap:8px}.nav-links{gap:11px}nav.main .nav-links a{font-size:11.5px;letter-spacing:.05em}nav.main a.nav-contact{padding:9px 12px;font-size:10px;letter-spacing:.08em}}
 </style>
 </head>
 <body>
@@ -298,11 +297,9 @@
   <section class="hero" id="top">
     <nav class="main fade" style="--fy:-10px;--fd:0s" aria-label="Primary">
       <div class="nav-links">
-        <a href="#about" class="nav-opt">About</a>
-        <a href="#skills" class="nav-opt">Skills</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
-        <a href="#experience">Experience</a>
-        <a href="assets/Sai_Pranav_Raj_Kandula_Resume.pdf" download="Sai_Pranav_Raj_Kandula_Resume.pdf" class="nav-opt">Resume ↓</a>
       </div>
       <a class="nav-contact" href="mailto:saipranavraj16@gmail.com?subject=Data%20Analyst%20Opportunity%20—%20Sai%20Pranav%20Raj%20Kandula">Contact Me</a>
     </nav>
@@ -313,10 +310,10 @@
       <div class="hero-title-wrap">
         <h1 class="hero-title hero-heading fade" style="--fy:20px;--fd:.05s">Hi, I&rsquo;m <br class="br">Pranav</h1>
       </div>
-      <p class="hero-sub fade" style="--fy:12px;--fd:.1s"><span class="nw">Sai Pranav Raj Kandula</span><span class="dot" aria-hidden="true">•</span><span class="nw">M.S. Business Analytics &amp; AI</span><span class="dot" aria-hidden="true">•</span><span class="nw">UT Dallas &rsquo;27</span></p>
+      <p class="hero-sub fade" style="--fy:12px;--fd:.1s"><span class="nw">Sai Pranav Raj Kandula</span> <span class="dot" aria-hidden="true">•</span> <span class="nw">M.S. Business Analytics &amp; AI</span> <span class="dot" aria-hidden="true">•</span> <span class="nw">UT Dallas &rsquo;27</span></p>
       <div class="fade" style="--fy:12px;--fd:.15s">
         <p class="hero-tag">A data analyst turning raw data into decisions that hold up</p>
-        <p class="hero-open"><i></i>Open to Summer 2027 internships &amp; 2027 new-grad roles</p>
+        <p class="hero-open"><i></i>Open to Summer 2027 internships &amp; 2027 <span style="white-space:nowrap">new-grad roles</span></p>
         <p class="hero-meta">Irving, TX · Open to relocate</p>
         <div class="hero-cta">
           <a class="contact-btn" href="assets/Sai_Pranav_Raj_Kandula_Resume.pdf" download="Sai_Pranav_Raj_Kandula_Resume.pdf">Download Resume ↓</a>
