@@ -151,7 +151,7 @@
   .gal-group-tiles{display:flex;gap:12px}
   .gal-tile{position:relative;flex:none;width:300px;height:194px;margin:0;border-radius:16px;overflow:hidden;background:#fff;border:1px solid rgba(215,226,234,.14);scroll-snap-align:start;box-shadow:0 12px 30px rgba(0,0,0,.35)}
   @media(min-width:768px){.gal-tile{width:440px;height:282px}}
-  .gal-tile picture,.pimg.shot picture{display:block;width:100%;height:100%}
+  .gal-tile picture{display:block;width:100%;height:100%}
   .gal-tile img{width:100%;height:100%;object-fit:cover;object-position:top left;display:block;pointer-events:none;user-select:none;-webkit-user-drag:none}
   .gal-tile figcaption{position:absolute;left:10px;bottom:10px;background:rgba(12,12,12,.88);color:#EAF2F7;font-size:11px;letter-spacing:.13em;text-transform:uppercase;font-weight:600;padding:6px 11px;border-radius:999px}
 
@@ -204,45 +204,44 @@
   @media(min-width:768px){.projects{border-radius:60px 60px 0 0;margin-top:-56px;padding-left:40px;padding-right:40px}}
   .projects .sec-title{margin-bottom:20px}
   .projects-sub{text-align:center;color:#8fa3b0;font-weight:300;font-size:clamp(.95rem,1.8vw,1.2rem);max-width:620px;margin:0 auto 48px;line-height:1.55;padding:0 8px}
-  .stack-wrap{max-width:1180px;margin:0 auto}
-  .card-slot{height:92vh;min-height:600px}
-  @media(max-width:640px){.card-slot{height:auto;min-height:0;margin-bottom:22px}}
-  .pcard{position:sticky;top:96px;border-radius:40px;border:2px solid #D7E2EA;background:#0C0C0C;padding:16px;transform-origin:top center;will-change:transform}
-  @media(min-width:640px){.pcard{border-radius:50px;padding:24px}}
-  @media(min-width:768px){.pcard{border-radius:60px;padding:32px;top:128px}}
-  @media(max-width:640px){.pcard{position:relative;top:0!important}}
-  .pcard-top{display:flex;gap:16px;align-items:flex-start;flex-wrap:wrap}
-  .pcard .pnum{font-weight:900;font-size:clamp(2.8rem,9vw,110px);line-height:.9;color:#D7E2EA;flex:none}
-  .pcard .pmeta{flex:1 1 240px;min-width:200px;padding-top:6px}
-  .pcard .pcat{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#9db4c4;font-weight:500}
-  .pcard h3{font-size:clamp(1.5rem,3.6vw,2.6rem);font-weight:700;text-transform:uppercase;line-height:1.05;margin-top:4px;color:#F2F7FA}
-  .pcard .pdesc{color:#aebfcc;font-weight:300;line-height:1.55;margin-top:10px;font-size:clamp(.92rem,1.6vw,1.1rem);max-width:640px}
-  .pcard .pbtn{margin-left:auto;padding-top:6px}
+  .stack-wrap{max-width:1180px;margin:0 auto;display:flex;flex-direction:column;gap:28px}
+  @media(min-width:768px){.stack-wrap{gap:40px}}
+  .card-slot{scroll-margin-top:24px}
+  .pcard{position:relative;border-radius:32px;border:2px solid #D7E2EA;background:#0C0C0C;padding:20px}
+  @media(min-width:640px){.pcard{border-radius:44px;padding:28px}}
+  @media(min-width:768px){.pcard{border-radius:56px;padding:36px}}
+  .pcard-top{display:flex;gap:12px 24px;align-items:flex-start;flex-wrap:wrap}
+  .pcard .pnum{font-weight:900;font-size:clamp(2.8rem,8vw,104px);line-height:.85;color:#D7E2EA;flex:none}
+  .pcard .pmeta{flex:1 1 300px;min-width:0}
+  .pcard h3{font-size:clamp(1.5rem,3.4vw,2.5rem);font-weight:700;text-transform:uppercase;line-height:1.05;color:#F2F7FA;text-wrap:balance}
+  .pcard .pcat{margin-top:8px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#9db4c4;font-weight:500}
+  .pcard .pdesc{color:#c2d2dd;font-weight:300;line-height:1.6;margin-top:14px;font-size:clamp(1rem,1.5vw,1.125rem);max-width:62ch}
+  .pcard .pbtn{margin-left:auto}
   @media(max-width:700px){.pcard .pbtn{margin-left:0}}
-  .pgrid{display:flex;gap:12px;margin-top:20px}
-  @media(min-width:640px){.pgrid{gap:16px}}
-  .pcol-l{width:40%;display:flex;flex-direction:column;gap:12px}
-  .pcol-r{width:60%}
-  @media(min-width:640px){.pcol-l{gap:16px}}
-  .pimg{border-radius:28px;overflow:hidden;position:relative;border:1px solid rgba(215,226,234,.16)}
-  @media(min-width:640px){.pimg{border-radius:44px}}
-  .pimg .fill{position:absolute;inset:0;padding:16px;display:flex;flex-direction:column}
-  @media(min-width:768px){.pimg .fill{padding:22px}}
-  .pimg h5{font-size:clamp(13px,1.7vw,19px);font-weight:700;text-transform:uppercase;line-height:1.2}
-  .pimg .cap{font-size:clamp(11px,1.3vw,14px);font-weight:300;opacity:.85;line-height:1.4;margin-top:4px}
-  .pimg .big{margin-top:auto;font-weight:900;line-height:1;font-size:clamp(26px,4.2vw,54px)}
-  .pimg .big small{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:500;opacity:.75;margin-top:6px;line-height:1.4}
-  .pimg.shot{background:#fff;padding:0}
-  .pimg.shot img{width:100%;height:100%;object-fit:cover;object-position:top left;display:block}
-  .shot-badge{position:absolute;right:12px;top:12px;z-index:3;background:rgba(12,12,12,.88);color:#EAF2F7;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;padding:6px 11px;border-radius:999px;display:inline-flex;align-items:center;gap:7px}
+  .pgrid{display:grid;grid-template-columns:1fr;gap:16px;margin-top:28px;align-items:start}
+  @media(min-width:768px){.pgrid{grid-template-columns:2fr 3fr;gap:20px}}
+  .pcol-l,.pcol-r{display:flex;flex-direction:column;gap:16px;min-width:0}
+  @media(min-width:768px){.pcol-l{gap:20px}}
+  @media(max-width:767px){.pcol-r{order:-1}}
+  .pimg{border-radius:22px;overflow:hidden;position:relative;border:1px solid rgba(215,226,234,.16)}
+  @media(min-width:640px){.pimg{border-radius:28px}}
+  .pimg .fill{display:flex;flex-direction:column;padding:20px 22px 22px}
+  @media(min-width:768px){.pimg .fill{padding:24px 26px 26px}}
+  .pimg h5{font-size:clamp(14px,1.5vw,17px);font-weight:700;text-transform:uppercase;letter-spacing:.04em;line-height:1.2}
+  .pimg .cap{font-size:clamp(13.5px,1.2vw,15px);font-weight:300;color:#c2d2dd;line-height:1.55;margin-top:8px}
+  .pimg .big{margin-top:20px;font-weight:900;line-height:1;font-size:clamp(30px,3.6vw,48px);color:#F2F7FA}
+  .pimg .big small{display:block;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;font-weight:500;color:#9db4c4;margin-top:8px;line-height:1.45}
+  /* screenshot: the image at its own aspect ratio, labels underneath, nothing on top of it */
+  .pimg.shot{background:#141719;display:flex;flex-direction:column}
+  .pimg.shot picture{display:block;width:100%;height:auto;background:#fff}
+  .pimg.shot img{display:block;width:100%;height:auto}
+  .shot-foot{display:flex;flex-direction:column;gap:6px;padding:12px 16px 14px}
+  @media(min-width:768px){.shot-foot{padding:14px 20px 16px}}
+  .shot-badge{display:inline-flex;align-items:center;gap:7px;color:#9db4c4;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
   .shot-badge i{width:7px;height:7px;border-radius:50%;background:#2fd598;flex:none}
-  .shot-cap{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:28px 16px 12px;background:linear-gradient(180deg,transparent,rgba(12,12,12,.9) 55%);color:#EAF2F7;font-size:clamp(11.5px,1.35vw,14.5px);font-weight:400;line-height:1.4}
-  .shot-cap b{font-weight:700}
-  @media(min-width:768px){.shot-cap{padding:32px 22px 16px}}
-  .h-t{height:clamp(120px,15vw,215px)}
-  .h-b{height:clamp(150px,20vw,320px)}
-  .h-r{height:100%;min-height:calc(clamp(120px,15vw,215px) + clamp(150px,20vw,320px) + 14px)}
-  .pstack{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+  .shot-cap{color:#dbe5ec;font-size:clamp(13px,1.2vw,14.5px);font-weight:300;line-height:1.5}
+  .shot-cap b{font-weight:600;color:#F2F7FA}
+  .pstack{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
   .pstack span{font-size:11px;letter-spacing:.1em;text-transform:uppercase;border:1px solid rgba(215,226,234,.3);border-radius:999px;padding:6px 12px;color:#c6d5df;font-weight:500}
 
   /* ---------- EXPERIENCE STRIP ---------- */
@@ -456,22 +455,22 @@
           <div class="pcard-top">
             <div class="pnum">01</div>
             <div class="pmeta">
-              <div class="pcat">Forecasting · Client-style case study</div>
               <h3>Walmart Demand Forecasting</h3>
+              <p class="pcat">Forecasting · Client-style case study</p>
               <p class="pdesc">Forecast weekly demand for 9,147 product–store series across Walmart&rsquo;s three Texas stores (M5 data). On a 13-week holdout, LightGBM beat three simple baselines — 5.8% lower weighted error — which works out to 6.4–7.4% lower inventory cost in all four cost scenarios.</p>
+          <div class="pstack" aria-label="Tools"><span>Python</span><span>DuckDB SQL</span><span>LightGBM</span><span>Power BI</span><span>Parquet</span></div>
             </div>
             <div class="pbtn"><a class="ghost-btn" href="https://github.com/rajisworking16/walmart-demand-forecasting" target="_blank" rel="noopener" aria-label="Walmart Demand Forecasting: view code on GitHub (opens in a new tab)">View Code ↗</a></div>
           </div>
           <div class="pgrid">
             <div class="pcol-l">
-              <div class="pimg h-t shot"><picture><source type="image/avif" srcset="assets/p-walmart-chart.avif"><img decoding="async" width="1050" height="600" src="assets/p-walmart-chart.jpg" alt="Actual chart from the project: LightGBM inventory cost savings by demand pattern over 13 test weeks — intermittent series save about 8.7%, erratic about 6.3%" loading="lazy" /></picture><span class="shot-badge"><i></i>Actual chart</span></div>
-              <div class="pimg h-b t-a"><div class="fill"><h5>Where the money is</h5><p class="cap">Savings are real but concentrated — planner attention belongs on a small set of items. Data engineering behind it: 17.75M long rows, memory cut 59%, all 19,228,405 units verified through the reshape.</p><div class="big">Top 10%<small>Of series produce ~90%+ of savings · only 42.7% save in every scenario</small></div></div></div>
+              <div class="pimg shot"><picture><source type="image/avif" srcset="assets/p-walmart-chart.avif"><img decoding="async" width="1050" height="600" src="assets/p-walmart-chart.jpg" alt="Actual chart from the project: LightGBM inventory cost savings by demand pattern over 13 test weeks — intermittent series save about 8.7%, erratic about 6.3%" loading="lazy" /></picture><div class="shot-foot"><span class="shot-badge"><i></i>Actual chart</span></div></div>
+              <div class="pimg t-a"><div class="fill"><h5>Where the money is</h5><p class="cap">Savings are real but concentrated — planner attention belongs on a small set of items. Data engineering behind it: 17.75M long rows, memory cut 59%, all 19,228,405 units verified through the reshape.</p><div class="big">Top 10%<small>Of series produce ~90%+ of savings · only 42.7% save in every scenario</small></div></div></div>
             </div>
             <div class="pcol-r">
-              <div class="pimg h-r shot"><picture><source type="image/avif" srcset="assets/p-walmart-pbi.avif"><img decoding="async" width="1360" height="765" src="assets/p-walmart-pbi.jpg" alt="Screenshot of the actual Power BI dashboard for this project: 'Where does better forecasting pay off?' — WMAPE 0.363 for the simple method versus 0.342 for LightGBM, $10K saved, 7.30% savings, with savings by demand pattern and category" loading="lazy" /></picture><span class="shot-badge"><i></i>Actual screenshot</span><div class="shot-cap"><b>One-page Power BI model</b> — a star schema, so every slicer reaches every visual; totals reconcile to the Python notebook to the dollar.</div></div>
+              <div class="pimg shot"><picture><source type="image/avif" srcset="assets/p-walmart-pbi.avif"><img decoding="async" width="1360" height="764" src="assets/p-walmart-pbi.jpg" alt="Screenshot of the actual Power BI dashboard for this project: 'Where does better forecasting pay off?' — WMAPE 0.363 for the simple method versus 0.342 for LightGBM, $10K saved, 7.30% savings, with savings by demand pattern and category" loading="lazy" /></picture><div class="shot-foot"><span class="shot-badge"><i></i>Actual screenshot</span><p class="shot-cap"><b>One-page Power BI model</b> — a star schema, so every slicer reaches every visual; totals reconcile to the Python notebook to the dollar.</p></div></div>
             </div>
           </div>
-          <div class="pstack"><span>Python</span><span>DuckDB SQL</span><span>LightGBM</span><span>Power BI</span><span>Parquet</span></div>
         </article>
       </div>
 
@@ -481,22 +480,22 @@
           <div class="pcard-top">
             <div class="pnum">02</div>
             <div class="pmeta">
-              <div class="pcat">AI Analytics · Personal build</div>
               <h3>AI KPI Analyst</h3>
+              <p class="pcat">AI Analytics · Personal build</p>
               <p class="pdesc">A tool that explains <em>why</em> an e-commerce KPI moved. Python and SQL do the math; a local 7B LLM proposes hypotheses and tests them with guarded, read-only SQL; a deterministic verifier checks every number in the report.</p>
+          <div class="pstack" aria-label="Tools"><span>Python</span><span>SQL</span><span>DuckDB</span><span>Local LLM</span><span>Streamlit</span></div>
             </div>
             <div class="pbtn"><a class="ghost-btn" href="https://github.com/rajisworking16/ai-kpi-analyst" target="_blank" rel="noopener" aria-label="AI KPI Analyst: view code on GitHub (opens in a new tab)">View Code ↗</a></div>
           </div>
           <div class="pgrid">
             <div class="pcol-l">
-              <div class="pimg h-t shot"><picture><source type="image/avif" srcset="assets/p-kpi-trace.avif"><img decoding="async" width="1360" height="602" src="assets/p-kpi-trace.jpg" alt="Screenshot of the actual AI KPI Analyst agent trace: a supported hypothesis that São Paulo drove the revenue increase, the guarded SQL query behind it, and its result table" loading="lazy" /></picture><span class="shot-badge"><i></i>Actual screenshot</span></div>
-              <div class="pimg h-b t-f"><div class="fill"><h5>Honest limits</h5><p class="cap">Still wrong at rank 1 more often than right, fails the &ldquo;no single cause&rdquo; decoy, and takes 3–4 minutes a run. Reported, not hidden. Dataset: 99K Olist orders, 8 KPIs.</p><div class="big">7 / 12<small>True cause in top 3 — vs. 1 / 12 for an LLM-only baseline</small></div></div></div>
+              <div class="pimg shot"><picture><source type="image/avif" srcset="assets/p-kpi-trace.avif"><img decoding="async" width="1360" height="602" src="assets/p-kpi-trace.jpg" alt="Screenshot of the actual AI KPI Analyst agent trace: a supported hypothesis that São Paulo drove the revenue increase, the guarded SQL query behind it, and its result table" loading="lazy" /></picture><div class="shot-foot"><span class="shot-badge"><i></i>Actual screenshot</span></div></div>
+              <div class="pimg t-f"><div class="fill"><h5>Honest limits</h5><p class="cap">Still wrong at rank 1 more often than right, fails the &ldquo;no single cause&rdquo; decoy, and takes 3–4 minutes a run. Reported, not hidden. Dataset: 99K Olist orders, 8 KPIs.</p><div class="big">7 / 12<small>True cause in top 3 — vs. 1 / 12 for an LLM-only baseline</small></div></div></div>
             </div>
             <div class="pcol-r">
-              <div class="pimg h-r shot"><picture><source type="image/avif" srcset="assets/p-kpi-app.avif"><img decoding="async" width="1360" height="971" src="assets/p-kpi-app.jpg" alt="Screenshot of the actual AI KPI Analyst Streamlit app: revenue trend for the last 12 months and the detection table comparing March 2018 against February 2018 across all 8 KPIs" loading="lazy" /></picture><span class="shot-badge"><i></i>Actual screenshot</span><div class="shot-cap"><b>29.8% → 0%</b> — made-up numbers, LLM-only vs. with the verifier, across 12 planted anomalies. The verifier is the point: no number reaches the report unchecked.</div></div>
+              <div class="pimg shot"><picture><source type="image/avif" srcset="assets/p-kpi-app.avif"><img decoding="async" width="1360" height="970" src="assets/p-kpi-app.jpg" alt="Screenshot of the actual AI KPI Analyst Streamlit app: revenue trend for the last 12 months and the detection table comparing March 2018 against February 2018 across all 8 KPIs" loading="lazy" /></picture><div class="shot-foot"><span class="shot-badge"><i></i>Actual screenshot</span><p class="shot-cap"><b>29.8% → 0%</b> — made-up numbers, LLM-only vs. with the verifier, across 12 planted anomalies. The verifier is the point: no number reaches the report unchecked.</p></div></div>
             </div>
           </div>
-          <div class="pstack"><span>Python</span><span>SQL</span><span>DuckDB</span><span>Local LLM</span><span>Streamlit</span></div>
         </article>
       </div>
 
@@ -506,22 +505,22 @@
           <div class="pcard-top">
             <div class="pnum">03</div>
             <div class="pmeta">
-              <div class="pcat">Scenario Modeling · Personal build</div>
               <h3>Counterfactual: The Michael Jackson Trajectory</h3>
+              <p class="pcat">Scenario Modeling · Personal build</p>
               <p class="pdesc">A Monte Carlo scenario model of how one changed input — parenting style — branches a documented life. Each of 29 effect ranges is labeled by basis (research, sibling calibration, or assumption), and every run is seeded, so anyone can rerun it and get the same answer.</p>
+          <div class="pstack" aria-label="Tools"><span>Python</span><span>NumPy</span><span>Monte Carlo</span><span>Streamlit</span></div>
             </div>
             <div class="pbtn"><a class="ghost-btn" href="https://github.com/rajisworking16/jackson-counterfactual" target="_blank" rel="noopener" aria-label="Counterfactual: view code on GitHub (opens in a new tab)">View Code ↗</a></div>
           </div>
           <div class="pgrid">
             <div class="pcol-l">
-              <div class="pimg h-t shot"><picture><source type="image/avif" srcset="assets/p-mj-register.avif"><img decoding="async" width="1360" height="1209" src="assets/p-mj-register.jpg" alt="Screenshot of the actual assumptions register in the MJ Counterfactual app: the table of 29 modeled links, each labeled by basis — research, assumption, or sibling calibration" loading="lazy" /></picture><span class="shot-badge"><i></i>Actual screenshot</span></div>
-              <div class="pimg h-b t-e"><div class="fill"><h5>A control, not just a story</h5><p class="cap">An 8-sibling control group keeps the counterfactual honest — the comparison is against real trajectories, not vibes.</p><div class="big">33<small>Sourced events in the dossier</small></div></div></div>
+              <div class="pimg shot"><picture><source type="image/avif" srcset="assets/p-mj-register.avif"><img decoding="async" width="1360" height="1208" src="assets/p-mj-register.jpg" alt="Screenshot of the actual assumptions register in the MJ Counterfactual app: the table of 29 modeled links, each labeled by basis — research, assumption, or sibling calibration" loading="lazy" /></picture><div class="shot-foot"><span class="shot-badge"><i></i>Actual screenshot</span></div></div>
+              <div class="pimg t-e"><div class="fill"><h5>A control, not just a story</h5><p class="cap">An 8-sibling control group keeps the counterfactual honest — the comparison is against real trajectories, not vibes.</p><div class="big">33<small>Sourced events in the dossier</small></div></div></div>
             </div>
             <div class="pcol-r">
-              <div class="pimg h-r shot"><picture><source type="image/avif" srcset="assets/p-mj-dash.avif"><img decoding="async" width="1360" height="1114" src="assets/p-mj-dash.jpg" alt="Screenshot of the actual MJ Counterfactual Streamlit dashboard: parenting dials on the left, career branch probabilities — 12% no professional career, 33% later fame, 55% same timeline — and outcome bands on the right" loading="lazy" /></picture><span class="shot-badge"><i></i>Actual screenshot</span><div class="shot-cap"><b>Dials left, branches right</b> — at baseline: 12% no professional career, 33% later fame, 55% same timeline.</div></div>
+              <div class="pimg shot"><picture><source type="image/avif" srcset="assets/p-mj-dash.avif"><img decoding="async" width="1360" height="1114" src="assets/p-mj-dash.jpg" alt="Screenshot of the actual MJ Counterfactual Streamlit dashboard: parenting dials on the left, career branch probabilities — 12% no professional career, 33% later fame, 55% same timeline — and outcome bands on the right" loading="lazy" /></picture><div class="shot-foot"><span class="shot-badge"><i></i>Actual screenshot</span><p class="shot-cap"><b>Dials left, branches right</b> — at baseline: 12% no professional career, 33% later fame, 55% same timeline.</p></div></div>
             </div>
           </div>
-          <div class="pstack"><span>Python</span><span>NumPy</span><span>Monte Carlo</span><span>Streamlit</span></div>
         </article>
       </div>
     </div>
@@ -746,8 +745,6 @@
   function onScroll(){
     /* Animated text progress */
     updateAnimText();
-    /* Project card scaling */
-    updateCards();
   }
 
   /* ---------- AnimatedText: char-by-char scroll reveal ---------- */
@@ -779,31 +776,6 @@
     for (var i = 0; i < chars.length; i++) {
       chars[i].style.opacity = i < lit ? 1 : 0.78;
     }
-  }
-
-  /* ---------- Project stacking scale ---------- */
-  var cards = Array.prototype.slice.call(document.querySelectorAll(".pcard"));
-  var total = cards.length;
-  function updateCards(){
-    if (reduced || window.innerWidth <= 640) { cards.forEach(function(c){ c.style.transform = ""; }); return; }
-    cards.forEach(function(card, i){
-      var slot = card.parentElement;
-      var r = slot.getBoundingClientRect();
-      var vh = window.innerHeight;
-      /* progress of this slot scrolling past: 0 when it reaches viewport bottom area, 1 when fully past */
-      var p = Math.max(0, Math.min(1, (vh * 0.25 - r.top) / (vh * 0.9)));
-      var targetScale = 1 - (total - 1 - i) * 0.03;
-      /* Only scale down once a later card is arriving: use next slot position if exists */
-      var scale = 1;
-      if (i < total - 1) {
-        var next = cards[i + 1].parentElement.getBoundingClientRect();
-        var np = Math.max(0, Math.min(1, (vh - next.top) / vh));
-        scale = 1 - (1 - targetScale) * np;
-      }
-      card.style.transform = "scale(" + scale.toFixed(4) + ")";
-      card.style.top = (96 + i * 28) + "px";
-      if (window.innerWidth >= 768) card.style.top = (128 + i * 28) + "px";
-    });
   }
 
   var ticking = false;
